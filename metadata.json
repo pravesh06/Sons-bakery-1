@@ -1,0 +1,8 @@
+{
+  "name": "Remix: SnapSite AI",
+  "description": "Transform visual designs and screenshots into functional websites instantly using AI-generated HTML with hotlinked images.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
